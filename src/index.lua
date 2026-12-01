@@ -1,0 +1,2 @@
+-- frame-lite — minimal Lua helper module
+-- Author: @lindqvi57root
